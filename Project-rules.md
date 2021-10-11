@@ -63,7 +63,9 @@ git flow feature start <name of the feature>
 
 This will create a feature branch derived from dev. 
 
-You can now start developing your feature branch using classic git commands (``pull add push commit``). Once it's done you can do:
+You can now start developing your feature branch using classic git commands (``pull add push commit``). Once it's done you have 2 possibilities:
+
+##### Case 1: you know how to use git flow and you are comfortable with it
 
 ````bash
 git flow feature finish <name of the branch>
@@ -73,18 +75,13 @@ This will merge it in the dev branch  **locally** and delete the feature branch 
 
 The last step is to push your local modifications to the server. 
 
-**If you don't feel confortable doing it yourself, do: **
+##### Case 2: you don't know how to use git flow or/and you are not comfortable with it:
 
-````bash
-git checkout -b "Merge/<name of feature>"
-git push origin Merge/<name of feature>
-````
-
-Then go to github and create a Pull request. The admin will be more than happy to review your code and help you in the process.
-
-**If you feel confortable doing it yourself**:
-
-Just push to dev :)
+- Push your latest modification on your feature branche
+- Create a pull request on github
+- Ask the administrator for a review and let him merge your modifications remotely
+- Once the PR is merged, delete your branch locally, then remotely
+- Pull the dev branch.
 
 #### Create a release
 
