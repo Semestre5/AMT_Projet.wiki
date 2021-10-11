@@ -2,13 +2,13 @@
 
 ## IDE IntelliJ
 We explored the differents choices we have when we create a new project in IntelliJ. Based on JavaEE, we have 4 options :
-- *Java Enterprise*, the essential for a project in JavaEE.
+- **Java Enterprise**, the essential for a project in JavaEE.
 - Spring Initializr, optimized for the web development. Looks interesting at the beginning, but with further researches, we discovered that it's not a good idea to use this framework when we are not used to JavaEE.
 - Quarkus, optimized for the cloud development, useless for our project.
 - Micronaut, uses for microservices or serverless applications, useless too for our project.
 
 There is 2 options as build systems : 
-- *Maven*, the team as already work with it. Based for developing pure Java language-based applications.
+- **Maven**, the team as already work with it. Based for developing pure Java language-based applications.
 - Gradle, more optimized than Maven, but nobody worked with this. And as it is not easy at the beginning, we didn't want to loose time as  we have an equivalent.
 
 The decision was to use Java Enterprise with Maven.
