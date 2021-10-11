@@ -5,3 +5,5 @@ Welcome to the AMT_Projet wiki!
 [Project rules](./Project-rules)
 
 [Naming convention](./Naming-convention)
+
+[Technological choices](./Technological-choices)
