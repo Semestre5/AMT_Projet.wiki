@@ -46,7 +46,22 @@ You can now start developing your feature branch using classic git commands (``p
 git flow feature finish <name of the branch>
 ````
 
-This will merge it in the dev branch and delete the feature branch. If it does not delete the feature branche, please feel free to do it yourself. 
+This will merge it in the dev branch  **locally** and delete the feature branch **locally and remotely**. If it does not delete the feature branche, please feel free to do it yourself. 
+
+The last step is to push your local modifications to the server. 
+
+**If you don't feel confortable doing it yourself, do: **
+
+````bash
+git checkout -b "Merge/<name of feature>"
+git push origin Merge/<name of feature>
+````
+
+Then go to github and create a Pull request. The admin will be more than happy to review your code and help you in the process.
+
+**If you feel confortable doing it yourself**:
+
+Just push to dev :)
 
 #### Create a release
 
@@ -64,7 +79,7 @@ Once you're done with the fixing
 git flow finish release 
 ````
 
-And this will merge the release in the main and delete the branch.
+And this will merge the release in the main **localy** and delete the branch.
 
 ### Git GUI
 
