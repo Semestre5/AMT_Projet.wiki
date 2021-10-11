@@ -1,16 +1,17 @@
-Brouillon - notes
-
 # Technological choices
 
 ## IDE IntelliJ
+We explored the differents choices we have when we create a new project in IntelliJ. Based on JavaEE, we have 4 options :
+- *Java Enterprise*, the essential for a project in JavaEE.
+- Spring Initializr, optimized for the web development. Looks interesting at the beginning, but with further researches, we discovered that it's not a good idea to use this framework when we are not used to JavaEE.
+- Quarkus, optimized for the cloud development, useless for our project.
+- Micronaut, uses for microservices or serverless applications, useless too for our project.
 
-- Java Enterprise
-- Spring Initializr
-  - Optimisé pour le développement web -> intéressant dirais-je
-- Quarkus
-  - Optimisé pour le développement cloud -> pas utile
-- Micronaut
-  - Pour des microservices ou applications sans serveur -> pas utile
+There is 2 options as build systems : 
+- *Maven*, the team as already work with it. Based for developing pure Java language-based applications.
+- Gradle, more optimized than Maven, but nobody worked with this. And as it is not easy at the beginning, we didn't want to loose time as  we have an equivalent.
+
+The decision was to use Java Enterprise with Maven.
 
 ### Motivation
 Easy configuration of the tools Easy integration of different tools using plugins Team members already know this tool, and avoids training time This tool is recommended for java development
@@ -26,6 +27,12 @@ Tomcat
 
 ### Motivation
 During the local installation, we tried to integrate the other big competitor of Tomcat, namely Glassfish, but despite 1 hour of attempt, we were not able to set it up with intelliJ, so for reasons time savings, and full TomCat documentation available, the choice was easy
+
+Tomcat is a quick and easy way to run your applications in Ubuntu. It provides quick loading and helps run a server more efficiently
+Tomcat contains a suite of comprehensive, built-in customization choices which enable its users to work flexibly
+Tomcat is a free, open-source application. It offers great customization through access to the code
+Tomcat offers its users an extra level of security
+Thanks to its stability, even if you face issues in Tomcat, it doesn’t stop the rest of the server from working
 
 ## Database
 MySQL
