@@ -5,3 +5,69 @@ Every documentation, code commentaries, and implementation shall be in **English
 # Wiki and README format
 
 All wiki pages and the project README must be written in markdown. If you are looking for a smooth markdown editor, [typora](https://typora.io/) is a good option. 
+
+# How to use git
+
+## Git flow
+
+### Repository organisation
+
+We decided to use the git flow workflow. It is a clean way to interact with a git project and creating branches. 
+
+The project will be devided into these branches:
+
+**main**: this branch is the product, it is protected and you should <ins>never</ins> push on it directly (you will not have the access anyway, but it is just a friendly reminder)
+
+**Dev**: it derives from the main branch, this is where all the improvements of the project are made. All the feature branch will derive from this one.
+
+**Feature/branch**: Every new feature will be created on its specific branch derived from dev. The merge with the dev branch must be done through a pull request. 
+
+**Release**: this branch will be used to go from the dev to the main. Every time we want to update the product from the dev, we will create a release branch from the dev that will manage conflicts with the main.
+
+![Workflow Gitflow – Branches de livraison](https://wac-cdn.atlassian.com/dam/jcr:8f00f1a4-ef2d-498a-a2c6-8020bb97902f/03%20Release%20branches.svg?cdnVersion=1841)
+
+### How to interact with the repository
+
+#### Work on a feature
+
+Git flow is available on the git command.
+
+Let's say you want to add a feature, do the following:
+
+````bash
+git flow feature start <name of the feature>
+````
+
+This will create a feature branch derived from dev. 
+
+You can now start developing your feature branch using classic git commands (``pull add push commit``). Once it's done you can do:
+
+````bash
+git flow feature finish <name of the branch>
+````
+
+This will merge it in the dev branch and delete the feature branch. If it does not delete the feature branche, please feel free to do it yourself. 
+
+#### Create a release
+
+When you want to create a release do 
+
+````bash
+git flow start release 
+````
+
+This will create the intermediate branch between dev and main (it is derived from dev though), that will allow you to fix all the conflicts between dev and main before merging. 
+
+Once you're done with the fixing
+
+````bash
+git flow finish release 
+````
+
+And this will merge the release in the main and delete the branch.
+
+### Git GUI
+
+The above workflow can be a bit tricky to undersand and can be little counter intuitive. To help with that, we highly advise you to use a git GUI. 
+
+The GUI [gitKraken](https://www.gitkraken.com/) is efficient and implements git flow and is user friendly.
