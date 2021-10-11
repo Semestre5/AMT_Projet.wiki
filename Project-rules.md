@@ -28,6 +28,29 @@ The project will be devided into these branches:
 
 ### How to interact with the repository
 
+#### Install and init git flow
+
+##### Installation:
+
+````bash
+sudo apt install git-flow
+````
+
+##### initialisation
+
+If it is your first time using git flow on this project: 
+
+- clone the project
+- locally do:
+
+````bash
+git flow init
+````
+
+and press enter **until they ask you for development branch** and put **dev** instead of development. 
+
+And you are good to go !! :)
+
 #### Work on a feature
 
 Git flow is available on the git command.
