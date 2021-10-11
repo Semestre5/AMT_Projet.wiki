@@ -88,7 +88,7 @@ The last step is to push your local modifications to the server.
 When you want to create a release do 
 
 ````bash
-git flow start release 
+git flow start release v<name of release (generally version number)>
 ````
 
 This will create the intermediate branch between dev and main (it is derived from dev though), that will allow you to fix all the conflicts between dev and main before merging. 
@@ -96,13 +96,15 @@ This will create the intermediate branch between dev and main (it is derived fro
 Once you're done with the fixing
 
 ````bash
-git flow finish release 
+git flow finish release v<name of release (generally version number)>
 ````
 
 And this will merge the release in the main **localy** and delete the branch.
 
+**IMPORTANT**: do not forgot the "v" at the beginning of the release name. 
+
 ### Git GUI
 
-The above workflow can be a bit tricky to undersand and can be little counter intuitive. To help with that, we highly advise you to use a git GUI. 
+The above workflow can be a bit tricky to undersand and can be a little counter intuitive. To help with that, we highly advise you to use a git GUI. 
 
 The GUI [gitKraken](https://www.gitkraken.com/) is efficient and implements git flow and is user friendly.
