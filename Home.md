@@ -9,3 +9,5 @@ Welcome to the AMT_Projet wiki!
 [Technological choices](./Technological-choices)
 
 [Product vision](./Product-Vision)
+
+[Good practices](./Good-practices)
