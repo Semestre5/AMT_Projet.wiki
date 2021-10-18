@@ -4,7 +4,8 @@ To deploy the application to the DMZ server, we created a github action to deplo
 
 
 ## settings.xml in Maven
-<settings>
+
+`<settings>
     <servers>
         <server>
             <id>tomcat9</id>
@@ -12,7 +13,7 @@ To deploy the application to the DMZ server, we created a github action to deplo
             <password>admin</password>
         </server>
     </servers>
-</settings>
+</settings>`
 
 ## tomcat-users.xml in tomcat9 configuration
 <role rolename="tomcat"/>
