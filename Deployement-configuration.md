@@ -1,0 +1,39 @@
+# Déployement configuration
+
+To deploy the application to the DMZ server, we created a github action to deploy the source code to the remote server and deploy it. To do this, we had to modify the configuration of Maven and tomcat.
+
+
+## settings.xml in Maven
+`<settings>
+    <servers>
+        <server>
+            <id>tomcat9</id>
+            <username>admin</username>
+            <password>admin</password>
+        </server>
+    </servers>
+</settings>`
+
+## tomcat-users.xml in tomcat9 configuration
+`<role rolename="tomcat"/>
+  <role rolename="role1"/>
+  <role rolename="manager-gui"/>
+  <role rolename="manager-script"/>
+  <role rolename="manager-jmx" />
+  <user username="admin" password="admin" roles="tomcat, role1, manager-gui, manager-script, manager-jmx"/>
+</role>
+`
+
+## Maven depedency for deploy
+`<plugin>
+     <groupId>org.apache.tomcat.maven</groupId>
+     <artifactId>tomcat7-maven-plugin</artifactId>
+     <version>2.0</version>
+     <configuration>
+         <url>http://localhost:8080/manager/text</url>
+         <path>/workinprogress</path>
+      </configuration>
+ </plugin>`
+
+## Maven command for deploy
+`mvn tomcat7:deploy`
