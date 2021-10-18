@@ -52,3 +52,7 @@ You need to have the 2 keys in your current folder to start this script
 
 ## Maven command for deploy
 `mvn tomcat7:deploy`
+
+## script
+
+[Script github action](.github/workflows/CD.yml)
