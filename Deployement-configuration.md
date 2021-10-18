@@ -55,4 +55,4 @@ You need to have the 2 keys in your current folder to start this script
 
 ## script
 
-[Script github action](../github/workflows/CD.yml)
+[Script github action](../.github/workflows/CD.yml)
