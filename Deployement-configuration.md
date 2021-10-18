@@ -2,6 +2,15 @@
 
 To deploy the application to the DMZ server, we created a github action to deploy the source code to the remote server and deploy it. To do this, we had to modify the configuration of Maven and tomcat.
 
+## Manually connection to distant server
+````bash
+# Establish tunnels to DMZ Zone
+ssh -f -N -L 23:10.0.1.20:22 -L 8082:10.0.1.20:8080 WORKINPROGRESS@16.170.194.237 -i ./AMT-DMZ-WORKINPROGRESS.pem
+
+# Establish connection to the applicat server in the private subnet
+ssh admin@localhost -p 23 -i ./AMT-WORKINPROGESS.pem
+````
+You need to have the 2 keys in your current folder to start this script
 
 ## settings.xml in Maven
 
