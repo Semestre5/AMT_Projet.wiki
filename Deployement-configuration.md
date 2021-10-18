@@ -6,23 +6,38 @@ To deploy the application to the DMZ server, we created a github action to deplo
 ## settings.xml in Maven
 
 `<settings>
+
     <servers>
+
         <server>
+
             <id>tomcat9</id>
+
             <username>admin</username>
+
             <password>admin</password>
+
         </server>
+
     </servers>
+
 </settings>`
 
 ## tomcat-users.xml in tomcat9 configuration
+````xml
 <role rolename="tomcat"/>
+
   <role rolename="role1"/>
+
   <role rolename="manager-gui"/>
+
   <role rolename="manager-script"/>
+
   <role rolename="manager-jmx" />
+
   <user username="admin" password="admin" roles="tomcat, role1, manager-gui, manager-script, manager-jmx"/>
 </role>
+````
 
 ## Maven depedency for deploy
 <plugin>
