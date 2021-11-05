@@ -1,3 +1,4 @@
+
 Welcome to the AMT_Projet wiki!
 
 # Table of content
@@ -7,3 +8,10 @@ Welcome to the AMT_Projet wiki!
 [Naming convention](./Naming-convention)
 
 [Technological choices](./Technological-choices)
+
+[Product vision](./Product-Vision)
+
+[Good practices](./Good-practices)
+
+[Deployement configuration](./Deployement-configuration)
+
