@@ -39,3 +39,11 @@ MySQL
 
 ### Motivation
 The choice of the database was more complicated, but we chose mySQL for the possibility of easily setting up a server locally, with default rights. We have considered using MS Access, but this tool is chargeable. Another motivation for our choice is the list of tools allowing without a graphical interface to very easily manage our structure, either with scripts
+
+## ORM Framework 
+Hibernate 
+
+## Motivation 
+Hibernate framework is an Object Relation Mapping framework giving us the opportunity to use POJO objects as tables from Db. We opted for this framework for two main reasons : 
+ - The easiness in integrating the framework to dev environment, specially when we are using IntelliJ as IDE . The mix offers a great UI & UX as it enhances dev teams efficiency. 
+ - The clearness of its documentations. Should we ever encounter any error, surely there is an answer there.  
